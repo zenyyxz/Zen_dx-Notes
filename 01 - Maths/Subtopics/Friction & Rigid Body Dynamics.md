@@ -171,6 +171,8 @@ When a block of width $b$ and height $h$ is placed on an inclined plane whose an
 
 State Coulomb's relation for the force of limiting static friction $F_L$. :: $F_L = \mu R$ where $\mu$ is the coefficient of static friction and $R$ is normal reaction. <!--SR:!2026-11-20,1,230-->
 
+State the condition on the coefficient of friction for a body to remain in equilibrium on a rough surface. :: $\mu \ge \frac{F}{R}$, equivalently $F \le \mu R$. Equality is limiting equilibrium; if $\mu < F/R$ the surface cannot supply enough friction and the body slips.
+
 Define the angle of friction $\lambda$ and write its relationship with $\mu$. :: The angle between the total contact reaction and the normal reaction at limiting equilibrium; $\tan\lambda = \mu$. <!--SR:!2026-11-20,1,230-->
 
 What is the magnitude of the total contact reaction $S$ at limiting equilibrium? :: $S = R\sqrt{1+\mu^2} = R\sec\lambda$. <!--SR:!2026-11-21,2,250-->

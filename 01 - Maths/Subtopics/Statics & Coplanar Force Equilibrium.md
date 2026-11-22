@@ -64,25 +64,46 @@ Let the three coplanar forces be $\vec{F}_1, \vec{F}_2, \vec{F}_3$.
 
 ## 3. The $m : n$ Cotangent Theorem (Full Proof)
 
-Let $D$ be a point on the base $BC$ of $\triangle ABC$ dividing it such that $\frac{BD}{DC} = \frac{m}{n}$. Let $\angle ADB = \theta$, $\angle ADC = 180^\circ - \theta$.
+Let $D$ lie on $BC$ of $\triangle ABC$ with $BD : DC = m : n$. Define
+$$\alpha = \angle BAD, \qquad \beta = \angle CAD, \qquad \theta = \angle ADC.$$
+Then $\angle ADB = 180^\circ - \theta$, and in $\triangle ABD$,
+$$\angle BAD = 180^\circ - B - (180^\circ - \theta) = \theta - B.$$
+
+```text
+            A
+           /|\
+        α / | \ β
+         /  |  \
+        B---D---C
+          m   n
+```
 
 ### Part 1: In terms of base angles $B$ and $C$
-In $\triangle ABD$, applying the Sine Rule:
-$$\frac{BD}{\sin\angle BAD} = \frac{AD}{\sin B} \implies BD = \frac{AD\sin(\theta - B)}{\sin B} = AD(\sin\theta\cot B - \cos\theta)$$
+Sine rule in $\triangle ABD$:
+$$BD = \frac{AD\sin(\theta - B)}{\sin B} = AD(\sin\theta\cot B - \cos\theta)$$
 
-In $\triangle ACD$, applying the Sine Rule:
-$$\frac{CD}{\sin\angle CAD} = \frac{AD}{\sin C} \implies CD = \frac{AD\sin(180^\circ - (\theta + C))}{\sin C} = \frac{AD\sin(\theta + C)}{\sin C} = AD(\sin\theta\cot C + \cos\theta)$$
+Sine rule in $\triangle ACD$, where $\angle CAD = 180^\circ - \theta - C$:
+$$CD = \frac{AD\sin(\theta + C)}{\sin C} = AD(\sin\theta\cot C + \cos\theta)$$
 
-Taking the ratio $\frac{BD}{CD} = \frac{m}{n}$:
+Taking $BD : CD = m : n$:
 $$\frac{m}{n} = \frac{\sin\theta\cot B - \cos\theta}{\sin\theta\cot C + \cos\theta}$$
 $$m(\sin\theta\cot C + \cos\theta) = n(\sin\theta\cot B - \cos\theta)$$
-Dividing both sides by $\sin\theta$:
-$$m\cot C + m\cot\theta = n\cot B - n\cot\theta$$
-$$(m + n)\cot\theta = n\cot B - m\cot C \quad \text{or} \quad \boxed{(m + n)\cot\theta = m\cot B - n\cot C}$$
+$$(m + n)\cos\theta = \sin\theta\,(n\cot B - m\cot C)$$
+$$\boxed{n\cot B - m\cot C = (m + n)\cot\theta}$$
 
 ### Part 2: In terms of vertex angles $\alpha = \angle BAD$ and $\beta = \angle CAD$
-Similarly, expressing $BD$ and $CD$ using $\angle ADB = \theta$:
-$$(m + n)\cot\theta = n\cot\alpha - m\cot\beta$$
+From $\triangle ABD$ and $\triangle ACD$ respectively,
+$$BD = \frac{AD\sin\alpha}{\sin B}, \qquad CD = \frac{AD\sin\beta}{\sin C}.$$
+Since $B = \theta - \alpha$ and $C = 180^\circ - \beta - \theta$,
+$$\frac{m}{n} = \frac{\sin\alpha\,\sin(\beta + \theta)}{\sin\beta\,\sin(\theta - \alpha)}$$
+$$m\sin\beta\sin(\theta - \alpha) = n\sin\alpha\sin(\beta + \theta)$$
+Expanding and dividing by $\sin\alpha\sin\beta$:
+$$m(\sin\theta\cot\alpha - \cos\theta) = n(\cos\theta + \sin\theta\cot\beta)$$
+$$\boxed{m\cot\alpha - n\cot\beta = (m + n)\cot\theta}$$
+
+### Equivalent form using $\angle ADB$
+Because $\cot(\angle ADB) = \cot(180^\circ - \theta) = -\cot\theta$,
+$$(m + n)\cot(\angle ADB) = m\cot C - n\cot B = n\cot\beta - m\cot\alpha.$$
 
 ---
 
@@ -164,9 +185,9 @@ State Lami's theorem and the condition under which it is applicable. :: $\frac{P
 
 Prove why three non-parallel coplanar forces keeping a rigid body in equilibrium must be concurrent. :: The first two non-parallel forces intersect at $P$ with zero moment. For total moment $\sum M_P = 0$, the third force must also have zero moment about $P$, meaning its line of action passes through $P$. <!--SR:!2026-11-20,1,230-->
 
-What is the $m : n$ cotangent theorem in terms of base angles $B$ and $C$? :: $(m + n)\cot\theta = m\cot B - n\cot C$. <!--SR:!2026-11-21,2,250-->
+What is the $m : n$ cotangent theorem in terms of base angles $B$ and $C$ (with $BD:DC = m:n$ and $\theta = \angle ADC$)? :: $n\cot B - m\cot C = (m+n)\cot\theta$. <!--SR:!2026-11-21,2,250-->
 
-What is the $m : n$ cotangent theorem in terms of vertex angles $\alpha$ and $\beta$? :: $(m + n)\cot\theta = n\cot\alpha - m\cot\beta$. <!--SR:!2026-11-21,2,250-->
+What is the $m : n$ cotangent theorem in terms of vertex angles $\alpha = \angle BAD$ and $\beta = \angle CAD$ (with $BD:DC = m:n$ and $\theta = \angle ADC$)? :: $m\cot\alpha - n\cot\beta = (m+n)\cot\theta$. <!--SR:!2026-11-21,2,250-->
 
 What is the magnitude and position of the resultant of two like parallel forces $P$ and $Q$ acting at $A$ and $B$? :: Magnitude $R = P + Q$; acts at point $C$ between $A$ and $B$ such that $P \cdot AC = Q \cdot CB$. <!--SR:!2026-11-22,3,250-->
 

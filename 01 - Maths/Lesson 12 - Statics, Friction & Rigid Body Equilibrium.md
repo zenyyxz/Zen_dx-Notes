@@ -142,15 +142,33 @@ If a rigid body is in equilibrium under the action of **three coplanar forces**:
 
 ## 5. The Cotangent ($m : n$) Theorem
 
-In $\triangle ABC$, let $D$ divide base $BC$ in the ratio $m : n$ (i.e. $BD : DC = m : n$), and let $AD = d$:
+In $\triangle ABC$, let $D$ lie on $BC$ with $BD : DC = m : n$. Define
+- $\alpha = \angle BAD$ and $\beta = \angle CAD$ — the two parts into which $AD$ splits $\angle A$,
+- $\theta = \angle ADC$ — the angle on the $DC$ side of $AD$.
 
-1. **In terms of base angles $B$ and $C$**:
-   $$(m + n)\cot\theta = m\cot B - n\cot C$$
-   where $\theta = \angle ADB$.
+```text
+            A
+           /|\
+        α / | \ β
+         /  |  \
+        B---D---C
+          m   n
+```
 
-2. **In terms of vertex angles $\alpha$ and $\beta$**:
-   $$(m + n)\cot\theta = n\cot\alpha - m\cot\beta$$
-   where $\alpha = \angle BAD$ and $\beta = \angle CAD$.
+**Base-angle form** ($B$ at the $m$-end, $C$ at the $n$-end):
+
+$$\boxed{n\cot B - m\cot C = (m+n)\cot\theta}$$
+
+**Vertex-angle form** ($\alpha$ on the $m$-side, $\beta$ on the $n$-side):
+
+$$\boxed{m\cot\alpha - n\cot\beta = (m+n)\cot\theta}$$
+
+Equivalently, using the angle on the other side of $AD$, $\angle ADB = 180^\circ - \theta$:
+
+$$(m+n)\cot(\angle ADB) = m\cot C - n\cot B = n\cot\beta - m\cot\alpha$$
+
+> [!TIP] Remembering the pairing
+> In the base-angle form the coefficients **cross over** ($m$ with $C$, $n$ with $B$). In the vertex-angle form they stay on the **same side** ($m$ with $\alpha$, $n$ with $\beta$). Both equal $(m+n)\cot\theta$.
 
 This theorem provides an immediate shortcut for A/L problems involving a uniform rod resting in equilibrium inside a bowl, against a peg, or on inclined planes.
 
@@ -248,9 +266,9 @@ State the magnitude of the total contact reaction $S$ in terms of normal reactio
 
 What is the Cone of Friction? :: A cone of semi-vertical angle $\lambda$ centered on the normal; the total reaction $S$ must lie within or on this cone for equilibrium. <!--SR:!2026-11-22,3,250-->
 
-State the $m : n$ cotangent theorem in terms of base angles $B$ and $C$ for line $AD$ where $BD:DC = m:n$. :: $(m + n)\cot\theta = m\cot B - n\cot C$. <!--SR:!2026-11-22,3,250-->
+State the $m : n$ cotangent theorem in terms of base angles $B$ and $C$ for line $AD$ where $BD:DC = m:n$ and $\theta = \angle ADC$. :: $n\cot B - m\cot C = (m+n)\cot\theta$. <!--SR:!2026-11-22,3,250-->
 
-State the $m : n$ cotangent theorem in terms of vertex angles $\alpha$ and $\beta$ where $BD:DC = m:n$. :: $(m + n)\cot\theta = n\cot\alpha - m\cot\beta$. <!--SR:!2026-11-23,4,250-->
+State the $m : n$ cotangent theorem in terms of vertex angles $\alpha = \angle BAD$ and $\beta = \angle CAD$ where $BD:DC = m:n$ and $\theta = \angle ADC$. :: $m\cot\alpha - n\cot\beta = (m+n)\cot\theta$. <!--SR:!2026-11-23,4,250-->
 
 For a rectangular block of width $b$ and height $h$ on a rough plane, under what condition does slipping occur before toppling? :: Slipping occurs before toppling if $\mu < \frac{b}{2h}$. <!--SR:!2026-11-23,4,250-->
 
