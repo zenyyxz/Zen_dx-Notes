@@ -29,6 +29,15 @@ tags:
    - In kinetic motion: $F_k = \mu_k R$ (where $\mu_k \le \mu$)
 3. **Independence**: Limiting friction is independent of the apparent area of contact and, over reasonable ranges, independent of velocity.
 
+> [!IMPORTANT] The Equilibrium Condition for Friction
+> For a body to remain in equilibrium on a rough surface, that surface must be able to supply **the friction force the other forces demand**. Since the maximum available friction is $\mu R$, equilibrium requires
+> $$F \le \mu R \quad \Longleftrightarrow \quad \boxed{\mu \ge \frac{F}{R}}$$
+> where $F$ is the friction force actually required and $R$ is the normal reaction.
+>
+> - **$\mu > \dfrac{F}{R}$** — static friction self-adjusts below its maximum; the body stays at rest with $F < \mu R$.
+> - **$\mu = \dfrac{F}{R}$** — limiting equilibrium; relative motion is impending.
+> - **$\mu < \dfrac{F}{R}$** — the surface cannot supply enough friction; equilibrium is impossible and the body slips.
+
 ### 1.2 Angle of Friction $\lambda$
 Let the normal reaction be $R$ and the frictional force be $F$. The total reaction exerted by the surface is:
 $$\vec{S} = \vec{R} + \vec{F}$$
